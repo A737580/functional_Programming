@@ -1,0 +1,24 @@
+GHCi, version 9.6.6: https://www.haskell.org/ghc/  :? for help
+[1 of 2] Compiling Main             ( 2.hs, interpreted )
+Ok, one module loaded.
+True
+Just [5,3,4]
+3
+[1,3,4,5,7]
+True
+Just [5]
+2
+[3,5]
+True
+Just [10,15]
+True
+Just [5,3,4]
+3
+[1,3,4,5,7]
+True
+Just [5]
+2
+[3,5]
+True
+Just [10,15]
+Leaving GHCi.
